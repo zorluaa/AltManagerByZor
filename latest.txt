@@ -1,0 +1,3 @@
+2026.12.15.23
+https://github.com/xxeffect/zors-alt/releases/download/v2026.12.15.23/ZorsAlt.exe
+9130DED7AA29FE482540CC88E363DB73359D293C17F5FEF492B5BDCBDE83E6BF
